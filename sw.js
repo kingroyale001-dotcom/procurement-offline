@@ -1,5 +1,5 @@
-/* Keeps the offline app on the laptop, so it opens with no internet. Build 2026.12.30-my4k38cg */
-const CACHE = 'procurement-offline-2026.12.30-my4k38cg';
+/* Keeps the offline app on the laptop, so it opens with no internet. Build 2026.12.30-my4lx4yg */
+const CACHE = 'procurement-offline-2026.12.30-my4lx4yg';
 const FILES = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './maskable-512.png'].concat(["./exceljs.min.js"]);
 
 self.addEventListener('install', e => {
